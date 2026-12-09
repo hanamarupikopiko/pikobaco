@@ -28,11 +28,21 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
 .container { width: min(1080px, 100% - 40px); margin-inline: auto; }
-
+.container p,
+.container ul,
+.container ol {
+  max-width: 720px;
+  margin-inline: auto;
+}
 /* 本文中の画像を中央揃え */
 .container > img {
   margin-inline: auto;
   border-radius: 12px;
+}
+.container .section__subtitle {
+  display: block;
+  max-width: 720px;
+  margin-inline: auto;
 }
 
 /* ===== サイトメニュー ===== */
