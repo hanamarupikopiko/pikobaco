@@ -23,7 +23,7 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 body.is-locked { overflow: hidden; } /* モーダル表示中は背景をスクロールさせない */
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto;}
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
